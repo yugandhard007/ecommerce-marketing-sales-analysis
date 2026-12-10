@@ -2,6 +2,10 @@
 
 A full-year (2019) analysis of an online retailer: 52,924 transaction lines, 1,468 customers, and the company's marketing spend, coupons and tax tables. It answers **20 business questions** on acquisition, retention, coupons, products, marketing ROI, segmentation, cohorts, customer lifetime value (LTV) and pricing. Each finding is backed by a statistical test where one applies.
 
+**Walk-through:** a short captioned tour of this case study ([full video](assets/walkthrough.mp4)).
+
+![Walk-through](assets/walkthrough.gif)
+
 ![Python](https://img.shields.io/badge/Python-pandas_·_SciPy-3776AB?logo=python&logoColor=white) ![Stats](https://img.shields.io/badge/tests-t--test_·_ANOVA_·_Mann--Whitney-555)
 
 ## Key findings
